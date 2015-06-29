@@ -1,0 +1,1 @@
+So, to anyone who sees this, you probably are here for a reason, and that's because you're part of A Crown's Price and want to play a CK2 mod based off of it. If you're not here for that, well, I welcome you with open arms.
